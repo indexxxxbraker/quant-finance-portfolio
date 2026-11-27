@@ -463,6 +463,11 @@ change of measure. Most effective when the payoff has a localised
 ``important'' region (deep out-of-the-money options, rare events).
 See Glasserman~\cite[Chapter~4]{Glasserman}, Asmussen \&
 Glynn~\cite{AsmussenGlynn}.
+We take it up in a separate repository~\cite{CepedaIS}, for
+out-of-the-money calls and digitals under Black--Scholes: the change
+of measure adds a constant drift to the Brownian motion, and the drift
+is chosen so that the variance of the estimator is as small as
+possible.
 
 \paragraph{Multilevel Monte Carlo (MLMC).} Combine simulations at
 multiple discretisation grids, exploiting that fine-grid simulations
@@ -495,6 +500,12 @@ Glasserman~\cite[Section~1.1.3]{Glasserman}.
 S.\ Asmussen and P.\ W.\ Glynn,
 \emph{Stochastic Simulation: Algorithms and Analysis},
 Springer, 2007.
+
+\bibitem{CepedaIS}
+R.\ Cepeda Rocandio,
+\emph{Importance Sampling via Girsanov's Theorem},
+version 1.0.0, 2026,
+\href{https://github.com/indexxxxbraker/girsanov-importance-sampling}{github.com/indexxxxbraker/girsanov-importance-sampling}.
 
 \bibitem{Giles2008}
 M.\ B.\ Giles,

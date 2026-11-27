@@ -20,6 +20,8 @@ This repository grew out of my bachelor's thesis in Mathematics, [*From the Risk
 
 This project is my attempt to work through those three questions. I built it in the spring of 2026, during my Erasmus year in Rome, while I was finishing the thesis and the theory was fresh. It is organised in four phases of increasing difficulty, and every phase follows the same loop: write up the theory in LaTeX, implement it in Python, check it against an independent method within a stated tolerance, then port it to C++ and test it again.
 
+One remark of the thesis, that sampling under an equivalent measure and reweighting by the density is the idea behind importance sampling, is taken up in a follow-up repository, [girsanov-importance-sampling](https://github.com/indexxxxbraker/girsanov-importance-sampling), for out-of-the-money options under Black-Scholes.
+
 ## Highlights
 
 - **Heston priced four independent ways.** The PDE matches the Fourier price to within 0.1% for strikes 80–115 (0.3% at 120), and all eighteen Monte Carlo prices fall inside their 95% confidence intervals.
